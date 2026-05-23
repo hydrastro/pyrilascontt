@@ -54,6 +54,6 @@ The software-side PyrilAscon model includes Python tests and known-answer vector
 
 ## External hardware
 
-No external hardware is required.
+No external hardware is required!
 
 The design uses only the standard TinyTapeout digital input, output, bidirectional, clock, enable, and reset pins.
