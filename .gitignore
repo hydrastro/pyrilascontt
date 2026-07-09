@@ -1,29 +1,17 @@
-.DS_Store
-.idea
-*.vcd
-*.fst
-*.fst.hier
-runs
-tt_submission
-src/user_config.json
-src/config_merged.json
-test/sim_build
-test/__pycache__/
+# --- cocotb / Icarus Verilog simulation outputs --------------------------
+test/sim_build/
 test/results.xml
-test/gate_level_netlist.v
+test/__pycache__/
+**/__pycache__/
+*.pyc
 
-backup/
+# --- waveform dumps --------------------------------------------------------
 *.vcd
 *.fst
 
-backup/
-*.vcd
-*.fst
-sim_build/
-__pycache__/
+# --- LibreLane / hardening run outputs (if run locally) --------------------
+runs/
 
-backup/
-*.vcd
-*.fst
-sim_build/
-__pycache__/
+# --- editor / OS cruft ------------------------------------------------------
+.DS_Store
+*.swp
